@@ -11,6 +11,8 @@
   </tr>
 </table>
 
+## [⬇️ Download Latest Version (Windows)](https://github.com/Andrematomer/flicker-killer/releases/latest/download/Flicker.Killer.Setup.zip)
+
 If you're seeing a brief flash, flicker, or visual artifact when UI elements appear or disappear, you've found the right place.
 
 **The glitch can look different for everyone.** It might be a flash of colorful pixels like the demo above, a momentary black and white pattern, or even a screen of glitched stripes. As long as the *trigger* is the same, this tool should fix it.
@@ -46,10 +48,9 @@ The result? The glitch is eliminated entirely, and your fullscreen video playbac
 </p>
 
 ### Installation
-1.  Go to the [**Releases Page**](https://github.com/Andrematomer/flicker-killer/releases) for this project.
-2.  Download the latest `Flicker.Killer.Setup.exe` file.
-3.  Run the installer.
-4.  After installation, right-click the icon in your system tray and select "Run on Startup." You're all set!
+1.  Download [**`Flicker.Killer.Setup.zip`**](https://github.com/Andrematomer/flicker-killer/releases/latest/download/Flicker.Killer.Setup.zip) (or browse all versions on the [**Releases Page**](https://github.com/Andrematomer/flicker-killer/releases)).
+2.  Extract the `.zip` file and run the Setup `.exe` installer inside.
+3.  After installation, right-click the icon in your system tray and select "Run on Startup." You're all set!
 
 ### Known Limitations
 
